@@ -1,0 +1,32 @@
+<!doctype html>
+<title>PTT LNG — E2E Test Evidence</title>
+<style>
+:root{
+  --bg:#eef1f5; --surface:#ffffff; --border:#d8dee6; --text:#161a20; --text-2:#5a6472; --accent:#b6790e;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#10141a; --surface:#161b22; --border:#2a3140; --text:#e7ebf0; --text-2:#8b95a5; --accent:#e8a33d; }
+}
+:root[data-theme="dark"]{ --bg:#10141a; --surface:#161b22; --border:#2a3140; --text:#e7ebf0; --text-2:#8b95a5; --accent:#e8a33d; }
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'IBM Plex Sans',system-ui,sans-serif;padding:60px 24px}
+main{max-width:640px;margin:0 auto}
+p.eyebrow{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px;font-weight:600}
+h1{margin:0 0 8px;font-size:26px}
+p.sub{color:var(--text-2);margin:0 0 32px;line-height:1.5}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+a.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--text)}
+a.card:hover{border-color:var(--accent)}
+a.card b{display:block;font-size:15px;margin-bottom:4px}
+a.card span{font-size:13px;color:var(--text-2)}
+</style>
+<main>
+<p class="eyebrow">PTT LNG · E2E Evidence</p>
+<h1>Screenshot Galleries</h1>
+<p class="sub">Rendered via htmlpreview.github.io — click a link below.</p>
+<ul>
+<li><a class="card" href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/ASuntipab/ptt-lng-e2e-screenshots/main/gallery-core.html"><b>1. Core &amp; Adversarial Flows</b><span>59 screenshots — business flows + security probes</span></a></li>
+<li><a class="card" href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/ASuntipab/ptt-lng-e2e-screenshots/main/gallery-buttons.html"><b>2. Interactive Element Coverage</b><span>57 screenshots — every clickable control</span></a></li>
+<li><a class="card" href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/ASuntipab/ptt-lng-e2e-screenshots/main/gallery-ux.html"><b>3. Read-Only Page Walkthrough</b><span>72 screenshots — list/edit view per page</span></a></li>
+</ul>
+</main>
